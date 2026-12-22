@@ -3,7 +3,7 @@ psycopg==3.3.5
 psycopg-binary==3.3.5
 py3langid>=0.2
 requests>=2.32
-Scrapy==2.18.0
+Scrapy==2.20.0
 sentence-transformers>=3.0
 playwright>=1.40
 Pillow>=10.0
